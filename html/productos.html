@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestros Productos | El Buen Pan</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="/css/productos.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <header class="header">
+
+    <div class="container">
+
+      <!-- Logo (manda a inicio) -->
+      <div class="logo">
+        <a href="/actividad01.html">
+          <i class="fas fa-bread-slice"></i>
+          <span>La casa del pan</span>
+        </a>
+      </div>
+
+      <!-- Menú Desktop -->
+      <nav class="nav-desktop">
+        <ul class="nav-list">
+          <li><a href="/actividad01.html">Inicio</a></li>
+          <li><a href="/html/productos.html" class="nav-link active">Productos</a></li>
+          <li><a href="/html/historia.html" class="nav-link">Historia</a></li>
+          <li><a href="/html/servicios.html" class="nav-link">Servicios</a></li>
+          <li><a href="/html/contacto.html" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Acciones -->
+      <div class="user-actions">
+        <a href="tel:+521234567890" class="phone-btn">
+          <i class="fas fa-phone"></i>
+          <span>Llamar</span>
+        </a>
+
+        <a href="https://wa.me/521234567890" class="whatsapp-btn">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="/html/error.html" class="cart-btn">
+          <i class="fas fa-shopping-cart"></i>
+        </a>
+
+        <a href="/html/login.html" class="cart-btn">
+          <i class="fas fa-user"></i>
+        </a>
+      </div>
+
+      <!-- Botón móvil -->
+      <button class="menu-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+
+    <!-- Menú móvil -->
+    <nav class="nav-mobile">
+      <ul class="mobile-nav-list">
+        <li>
+          <a href="/actividad01.html" class="mobile-nav-link">
+            <i class="fas fa-home"></i> Inicio
+          </a>
+        </li>
+        <li>
+          <a href="/html/productos.html" class="mobile-nav-link active">
+            <i class="fas fa-bread-slice"></i> Productos
+          </a>
+        </li>
+        <li>
+          <a href="/html/historia.html" class="mobile-nav-link">
+            <i class="fas fa-history"></i> Historia
+          </a>
+        </li>
+        <li>
+          <a href="/html/servicios.html" class="mobile-nav-link">
+            <i class="fas fa-concierge-bell"></i> Servicios
+          </a>
+        </li>
+        <li>
+          <a href="/html/contacto.html" class="mobile-nav-link">
+            <i class="fas fa-phone"></i> Contacto
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ENCABEZADO DE PRODUCTOS -->
+  <header class="productos-header">
+    <nav class="breadcrumbs">
+      <a href="/actividad01.html">Inicio</a> › <span>Productos</span>
+    </nav>
+
+
+
+    
+
+    
+    <h1>Nuestros Productos</h1>
+    <img src="/img/Panaderia.jpg" alt="Pan artesanal horneado">
+    <p>
+      Elaborados artesanalmente con ingredientes de calidad, tradición y amor por el buen pan.
+    </p>
+  </header>
+
+
+
+  <main class="productos-container">
+
+
+    <div class="buscador">
+      <input type="text" id="busqueda" placeholder="Buscar producto..." >
+      <div id="sugerencias" class="sugerencias"></div>
+      <button id="btn-search">Buscar</button>
+      
+      
+    </div>
+
+
+    <!-- PANADERÍA -->
+    <section class="categoria" id="panaderia">
+      <h2><i class="fas fa-bread-slice"></i> Panadería Tradicional</h2>
+      <ul class="lista-productos">
+        <li>Pan de Molde</li>
+        <li>Pan Artesano</li>
+        <li>Pan Especial (sin gluten, integral)</li>
+      </ul>
+    </section>
+
+    <!-- PASTELERÍA -->
+    <section class="categoria" id="pasteleria">
+      <h2><i class="fas fa-cake-candles"></i> Pastelería y Repostería</h2>
+      <ul class="lista-productos">
+        <li>Pasteles por porciones</li>
+        <li>Tartas enteras para eventos</li>
+        <li>Postres individuales</li>
+      </ul>
+    </section>
+
+    <!-- BOLLERÍA -->
+    <section class="categoria" id="bolleria">
+      <h2><i class="fas fa-cookie-bite"></i> Bollería y Dulces</h2>
+      <p class="descripcion">
+        Croissants, conchas, roles, donas y dulces tradicionales recién horneados.
+      </p>
+    </section>
+
+    <!-- SALADOS -->
+    <section class="categoria" id="salados">
+      <h2><i class="fas fa-cheese"></i> Productos Salados</h2>
+      <p class="descripcion">
+        Empanadas, sándwiches y opciones ideales para desayunos o comidas rápidas.
+      </p>
+    </section>
+
+    <!-- PEDIDOS ESPECIALES -->
+    <section class="categoria categoria-especial" id="especiales">
+      <h2><i class="fas fa-gift"></i> Pedidos Especiales</h2>
+      <ul class="lista-productos">
+        <li>Tartas de cumpleaños personalizadas</li>
+
+        <li>Desayunos y boxes empresariales</li>
+        <li>Bodas y eventos especiales</li>
+      </ul>
+      <p class="nota">
+        📌 Todos los pedidos especiales se realizan bajo aviso previo.
+      </p>
+    </section>
+
+  </main>
+
+  <script src="/scripts/productos.js"></script>
+  <script src="/scripts/searchbar.js"></script>
+
+</body>
+</html>

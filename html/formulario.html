@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panadería Dulce Aroma</title>
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="/css/formulario_chat.css">
+
+  <!-- reCAPTCHA -->
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</head>
+
+<body>
+
+<h2 class="titulo">La casa del pan🍞</h2>
+
+
+
+<!-- FORMULARIO -->
+<h3 class="subtitulo">Pedido / Contacto</h3>
+
+<form id="formularioContacto">
+
+  <label>Nombre del cliente *</label>
+  <input type="text" id="nombre">
+  <div class="error" id="error-nombre"></div>
+
+  <label>Correo electrónico *</label>
+  <input type="text" id="email">
+  <div class="error" id="error-email"></div>
+
+  <label>Teléfono *</label>
+  <input type="text" id="telefono">
+  <div class="error" id="error-telefono"></div>
+
+  <label>Verificación: ¿Cuánto es 7 + 5? *</label>
+  <input type="number" id="pregunta">
+  <div class="error" id="error-pregunta"></div>
+
+  <label>Contraseña *</label>
+  <input type="password" id="clave">
+  <div class="error" id="error-clave"></div>
+
+  <!-- ✅ reCAPTCHA correcto -->
+<div class="g-recaptcha" data-sitekey="6LdYTGcsAAAAAIYCOJPR8ahWL2q1alkozu-Ez_wW"></div>
+
+<div class="error" id="error-captcha"></div>
+  <button type="submit">Enviar pedido</button>
+</form>
+
+
+<!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h2>La casa del pan®</h2>
+        <span>MX. 1975</span>
+        <p>
+          HORNEAMOS LOS 365 DÍAS DEL AÑO.<br />
+          DELEITANDO TUS SENTIDOS.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>INICIO</h4>
+        <a href="#">Tienda</a>
+        <a href="#">Sucursales</a>
+        <a href="#">Blog</a>
+        <a href="#">Facturación</a>
+        <a href="#">Contáctanos</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>MIEMBROS</h4>
+        <a href="#">Mi cuenta</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>LEGALES</h4>
+        <a href="#">Aviso de Privacidad</a>
+        <a href="#">Términos y Condiciones</a>
+        <a href="#">Privacidad Facebook</a>
+      </div>
+
+      <div class="footer-social">
+        <h4>SÍGUENOS</h4>
+        <div class="icons">
+          <i class="fab fa-facebook"></i>
+          <i class="fab fa-pinterest"></i>
+          <i class="fab fa-instagram"></i>
+          <i class="fab fa-tiktok"></i>
+        </div>
+
+        <h4>DESCARGA NUESTRA APP</h4>
+        <img src="/img/codigo-qr.png" alt="QR App" />
+      </div>
+    </div>
+  </footer>
+
+<!-- tu JS -->
+<script src="/scripts/chatB.js"></script>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+
+</body>
+</html>

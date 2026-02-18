@@ -1,0 +1,406 @@
+/* ================= VARIABLES DE COLOR ================= */
+:root {
+  --beige: #f5efe6;
+  --beige-oscuro: #e6d8c3;
+  --cafe: #6b4a2d;
+  --cafe-oscuro: #3b2a1f;
+  --blanco: #ffffff;
+  --gris: #777;
+}
+
+/* ================= RESET BÁSICO ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: var(--beige);
+  color: var(--cafe-oscuro);
+}
+
+/* ================= HEADER / NAV ================= */
+.header {
+  background-color: var(--beige);
+  border-bottom: 1px solid var(--beige-oscuro);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header .container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--cafe);
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+/* Nav */
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--cafe-oscuro);
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: var(--cafe);
+  transition: 0.3s;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Acciones */
+.user-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.phone-btn {
+  background-color: var(--beige-oscuro);
+  padding: 8px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: var(--cafe-oscuro);
+  font-size: 0.9rem;
+}
+
+.whatsapp-btn,
+.cart-btn {
+  background-color: var(--beige-oscuro);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cafe-oscuro);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.whatsapp-btn:hover,
+.cart-btn:hover {
+  background-color: var(--cafe);
+  color: var(--blanco);
+}
+
+/* ================= BREADCRUMBS ================= */
+.breadcrumbs {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+  font-size: 0.9rem;
+  color: var(--gris);
+}
+
+.breadcrumbs a {
+  text-decoration: none;
+  color: var(--cafe);
+}
+
+.breadcrumbs .actual {
+  color: var(--cafe-oscuro);
+  font-weight: bold;
+}
+
+/* ================= HISTORIA ================= */
+.historia {
+  padding: 80px 20px;
+  background-color: var(--beige);
+}
+
+.historia-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.historia-img img {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.historia-card {
+  background-color: var(--blanco);
+  padding: 45px;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+}
+
+.historia-card h2 {
+  font-size: 2.3rem;
+  margin-bottom: 20px;
+  color: var(--cafe-oscuro);
+}
+
+.historia-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.btn-historia {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 30px;
+  background-color: var(--cafe);
+  color: var(--blanco);
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-historia:hover {
+  background-color: var(--cafe-oscuro);
+  transform: translateY(-3px);
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  color: beige;
+  background-color: var(--cafe-oscuro);
+  color: var(--blanco);
+  padding: 70px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+}
+
+.footer h2,
+.footer h4 {
+  margin-bottom: 15px;
+}
+
+.footer p,
+.footer span {
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+.footer a {
+  display: block;
+  text-decoration: none;
+  color: #ddd;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.footer a:hover {
+  color: var(--beige);
+}
+
+.footer-social .icons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.footer-social i {
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.footer-social img {
+  width: 110px;
+  margin-top: 10px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .historia-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .historia-card {
+    padding: 35px 25px;
+  }
+
+  .nav-desktop {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+}
+
+
+
+
+
+
+.historia {
+  padding: 60px 20px;
+  background-color: #f8f4ee;
+}
+
+.historia-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 900px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+
+/* Primera sección: texto izquierda / imagen derecha */
+.historia .historia-container {
+  flex-direction: row;
+}
+
+/* Para alternar la imagen y el texto en la segunda sección */
+.historia-secundaria .historia-container {
+  flex-direction: row-reverse; /* Imagen a la derecha del texto */
+}
+
+.historia-img, .historia-card {
+  flex: 1;
+}
+
+.historia-img img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.historia-card h2 {
+  font-size: 28px;
+  color: #5a3d1b;
+  margin-bottom: 20px;
+}
+
+.historia-card p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.historia-card .destacado {
+  font-weight: bold;
+  font-style: italic;
+  margin: 20px 0;
+  color: #a3520a;
+}
+
+
+
+
+
+
+
+
+
+
+.historia-oscura {
+  background-color: #111; /* fondo oscuro */
+  color: #f5f5f5; /* texto blanco */
+  padding: 80px 20px;
+}
+
+.historia-oscura .historia-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.historia-oscura .historia-img {
+  flex: 1 1 45%;
+}
+
+.historia-oscura .historia-img img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.historia-oscura .historia-texto {
+  flex: 1 1 45%;
+  font-family: 'Georgia', serif;
+  line-height: 1.7;
+}
+
+.historia-oscura .historia-texto h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-family: 'Times New Roman', serif;
+}
+
+.historia-oscura .historia-texto p {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  color: #ddd;
+}
+
+/* Responsive para pantallas pequeñas */
+@media (max-width: 768px) {
+  .historia-oscura .historia-container {
+    flex-direction: column;
+    gap: 30px;
+  }
+  .historia-oscura .historia-img,
+  .historia-oscura .historia-texto {
+    flex: 1 1 100%;
+  }
+}
+
+/* Responsive general historia */
+@media (max-width: 900px) {
+  .historia-container {
+    flex-direction: column !important;
+    text-align: center;
+  }
+}

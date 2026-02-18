@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pago | Panadería</title>
+  <link rel="stylesheet" href="/css/pago.css">
+</head>
+<body>
+  <main class="pago-container">
+    <h1>Pago</h1>
+    <p>Confirma tu pedido y elige tu método de pago.</p>
+
+    <section class="resumen">
+      <h2>Resumen del pedido</h2>
+      <div id="listaPedido"></div>
+      <p class="total">Total: <span id="total">$0</span></p>
+    </section>
+
+    <section class="metodos">
+      <h2>Forma de pago</h2>
+      <label><input type="radio" name="pago" value="Efectivo" checked> Efectivo</label>
+      <label><input type="radio" name="pago" value="Tarjeta"> Tarjeta</label>
+      <label><input type="radio" name="pago" value="Transferencia"> Transferencia</label>
+
+      <button id="confirmarPago">Confirmar pedido</button>
+    </section>
+
+    <section class="notas">
+      <h2>Notas / Promociones</h2>
+      <p>✨ *Recuerda que los pedidos especiales se entregan con 24 horas de anticipación.*</p>
+      <p>🎉 *Hoy tenemos 2x1 en bolillos de caja.*</p>
+      <p>🕒 *Horario: 6:00 AM - 9:00 PM.*</p>
+      <p>📞 *Para pedidos grandes, llama al 123-456-7890.*</p>
+    </section>
+  </main>
+
+  <script src="/scripts/pago.js"></script>
+</body>
+</html>

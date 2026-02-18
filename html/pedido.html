@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Solicitar Pedido | Panadería</title>
+  <link rel="stylesheet" href="/css/pedido.css">
+</head>
+<body>
+  <main class="pedido-container">
+    <header class="pedido-header">
+      <h1>Solicitar Pedido</h1>
+      <p>Elige tus productos favoritos y la cantidad.</p>
+    </header>
+
+    <form id="pedidoForm" class="pedido-form">
+      <section class="productos-grid">
+
+        <div class="producto-card">
+          <h3>Pan dulce</h3>
+          <p class="precio">Desde $15</p>
+          <input type="number" min="0" value="0" name="panDulce">
+        </div>
+
+        <div class="producto-card">
+          <h3>Bolillo</h3>
+          <p class="precio">Desde $5</p>
+          <input type="number" min="0" value="0" name="bolillo">
+        </div>
+
+        <div class="producto-card">
+          <h3>Pastel</h3>
+          <p class="precio">Desde $120</p>
+          <input type="number" min="0" value="0" name="pastel">
+        </div>
+
+      </section>
+
+      <button type="submit" class="btn-pedido">Continuar al pago</button>
+    </form>
+  </main>
+
+  <script src="/scripts/pedido.js"></script>
+</body>
+</html>

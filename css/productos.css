@@ -1,0 +1,425 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* COLORES BASE */
+:root {
+  --crema: #f7f1e6;
+  --crema-oscuro: #e6dcc9;
+  --cafe: #6b4f3f;
+  --cafe-oscuro: #4b3621;
+}
+
+/* BODY */
+body {
+  background-color: var(--crema);
+  color: var(--cafe-oscuro);
+  line-height: 1.6;
+}
+
+/* HEADER */
+.productos-header {
+  background-color: var(--crema-oscuro);
+  text-align: center;
+  padding: 40px 20px 50px;
+}
+
+.productos-header h1 {
+  font-size: 2.5rem;
+  color: var(--cafe);
+  margin-bottom: 10px;
+}
+
+.productos-header p {
+  font-size: 1.1rem;
+}
+
+/* CONTENEDOR */
+.productos-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* CATEGORÍAS */
+.categoria {
+  background: #fffaf2;
+  border-radius: 14px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.categoria h2 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  color: var(--cafe);
+}
+
+.categoria h2 i {
+  margin-right: 8px;
+}
+
+/* LISTAS */
+.lista-productos {
+  list-style: none;
+  padding-left: 0;
+}
+
+.lista-productos li {
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--crema-oscuro);
+}
+
+/* TEXTO */
+.descripcion {
+  font-size: 1rem;
+  color: #5a4634;
+}
+
+/* ESPECIALES */
+.categoria.especial {
+  background-color: #f3ead8;
+}
+
+.nota {
+  margin-top: 15px;
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+
+
+/* ========================
+   HEADER / NAVBAR (AJUSTADO)
+======================== */
+
+.header {
+  background-color: var(--crema);
+  border-bottom: 1px solid #e0d5c5;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* CONTENEDOR IGUAL AL DE CONTACTOS */
+.header .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 15px 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  flex-wrap: nowrap;
+}
+
+/* LOGO */
+.logo {
+  flex: 0 0 auto;
+}
+
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--cafe);
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+/* NAV CENTRADO */
+.nav-desktop {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+/* LINKS */
+.nav-link {
+  text-decoration: none;
+  color: var(--cafe-oscuro);
+  font-weight: 500;
+  position: relative;
+  padding-bottom: 6px;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background-color: var(--cafe);
+  transition: 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+
+
+
+/* ========================
+   ACCIONES USUARIO
+======================== */
+
+.user-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.phone-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--beige);
+  padding: 8px 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: var(--cafe-oscuro);
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.phone-btn:hover {
+  background-color: var(--cafe);
+  color: var(--blanco);
+}
+
+.whatsapp-btn,
+.cart-btn {
+  width: 40px;
+  height: 40px;
+  background-color: var(--beige);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--cafe-oscuro);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+  background-color: #25d366;
+  color: white;
+}
+
+.cart-btn:hover {
+  background-color: var(--cafe);
+  color: var(--blanco);
+}
+
+/* ========================
+   BOTÓN MENÚ MÓVIL
+======================== */
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.menu-toggle .bar {
+  width: 26px;
+  height: 3px;
+  background-color: var(--cafe-oscuro);
+}
+
+/* ========================
+   NAV MÓVIL
+======================== */
+
+.nav-mobile {
+  display: none;
+  background-color: var(--crema);
+  border-top: 1px solid #e0d5c5;
+}
+
+.nav-mobile.active {
+  display: block;
+}
+
+.mobile-nav-list {
+  list-style: none;
+  padding: 15px 20px;
+}
+
+.mobile-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  text-decoration: none;
+  color: var(--cafe-oscuro);
+  border-bottom: 1px solid #e0d5c5;
+  font-size: 1rem;
+}
+
+/* ========================
+   RESPONSIVE
+======================== */
+
+@media (max-width: 900px) {
+  .nav-desktop {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+}
+
+
+.breadcrumbs {
+  max-width: 1200px;
+  margin: 20px auto 10px;
+  padding: 0 30px;
+  font-size: 0.9rem;
+  color: var(--cafe);
+  text-align: left;
+}
+
+.breadcrumbs a {
+  text-decoration: none;
+  color: var(--cafe);
+  font-weight: 500;
+}
+
+.breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbs span {
+  font-weight: 600;
+}
+
+/* ========================
+   BARRA SUPERIOR
+======================== */
+
+.barra-superior {
+  color: var(--cafe);
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 30px;
+
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+}
+
+/* Breadcrumbs izquierda */
+.breadcrumbs {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--cafe);
+}
+
+/* Buscador centrado EXACTO */
+.buscador {
+  justify-self: center;
+  display: flex;
+  gap: 12px;
+}
+
+
+
+
+
+
+
+/* ========================
+   BUSCADOR PRODUCTOS
+======================== */
+
+.buscador input {
+  padding: 10px 35px;
+  border-radius: 50px;
+  border: 1px solid #d8c8b4;
+  background-color: #f3ead8; /* beige suave */
+  font-size: 0.9rem;
+  color: var(--cafe-oscuro);
+  width: 290px;
+  transition: 0.3s ease;
+}
+
+.buscador input::placeholder {
+  color: #8b6f5a; /* semi café */
+}
+
+.buscador input:focus {
+  outline: none;
+  border-color: var(--cafe);
+  background-color: #9f9b96;
+}
+
+/* Botón buscar */
+.buscador button {
+  padding: 10px 40px;
+  border-radius: 25px;
+  border: none;
+  background-color: #e6dcc9; /* beige un poco más fuerte */
+  color: var(--cafe);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+
+  position: relative;
+  top: 02px; /* súbelo ajustando este número */
+}
+
+.buscador button:hover {
+  background-color: var(--cafe);
+  color: white;
+}
+
+
+.buscador {
+  position: relative;
+  width: 300px;
+}
+
+.sugerencias {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+  display: none;
+  z-index: 1000;
+}
+
+.sugerencias div {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.sugerencias div:hover {
+  background: #f2f2f2;
+}

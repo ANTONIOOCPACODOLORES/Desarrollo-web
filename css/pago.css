@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f6f1e6;
+  color: #4a3a2a;
+}
+
+.pago-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  color: #5a3d2b;
+}
+
+p {
+  color: #7a5a3b;
+}
+
+/* Resumen */
+.resumen {
+  background: #fff8ef;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.resumen h2 {
+  margin-top: 0;
+}
+
+.total {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Métodos de pago */
+.metodos {
+  background: #fff8ef;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
+
+.metodos label {
+  display: block;
+  margin: 10px 0;
+}
+
+#confirmarPago {
+  width: 100%;
+  padding: 12px;
+  background: #d9b38c;
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+#confirmarPago:hover {
+  background: #c99d75;
+}
+
+/* Notas */
+.notas {
+  background: #fff8ef;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.notas p {
+  margin: 8px 0;
+}

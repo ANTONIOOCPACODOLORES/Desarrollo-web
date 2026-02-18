@@ -1,0 +1,106 @@
+/* GENERAL */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdf6ec;
+  color: #4b2e1e;
+}
+
+.ventas {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+}
+
+/* HERO */
+.ventas-hero {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.ventas-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.ventas-hero p {
+  font-size: 1.2rem;
+  color: #6b4a32;
+}
+
+/* CATEGORIAS */
+.categoria {
+  margin-bottom: 4rem;
+}
+
+.categoria h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background-color: #fffaf3;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 1rem;
+  font-size: 1.3rem;
+}
+
+.card p {
+  margin: 0 1rem 1.5rem;
+  color: #6b4a32;
+}
+
+/* PEDIDOS ESPECIALES */
+.especial {
+  background-color: #f3e3d1;
+  padding: 3rem;
+  text-align: center;
+  border-radius: 18px;
+}
+
+.especial h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.especial p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.btn-especial {
+  background-color: #8b5e3c;
+  color: #fff;
+  padding: 0.9rem 2rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-especial:hover {
+  background-color: #6d452b;
+}
